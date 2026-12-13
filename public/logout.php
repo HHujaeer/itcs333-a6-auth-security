@@ -1,6 +1,5 @@
 <?php
 declare(strict_types=1);
-// ITCS333 A6 reference solution — logout.
 session_start();
 $_SESSION = [];
 if (ini_get('session.use_cookies')) {
